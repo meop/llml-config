@@ -11,5 +11,5 @@ llama-server:
       - --kv-offload
       - --models-autoload
       - --models-max 1
-      - --models-preset v:/model/llama/models.ini
+      - --models-preset ${LLML_LLAMA_SERVER_MODELS_INI}
       - --sleep-idle-seconds 600
