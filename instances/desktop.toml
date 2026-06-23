@@ -1,14 +1,4 @@
-[download]
-provider = "hf"
-
-[download.defaults]
-include = [
-  "*mmproj*BF16.gguf",
-  "*UD*Q4_K_XL.gguf",
-]
-
-[serve]
-provider = "llama-server"
+[serve.llama-server]
 arguments = [
   "--host 0.0.0.0",
   "--port 8080",
@@ -22,20 +12,24 @@ arguments = [
   "--models-preset ${LLML_LLAMA_SERVER_MODELS_INI}",
   "--sleep-idle-seconds 600",
 ]
-
-[llama-server]
 models-version = 1
 
-[llama-server.models-defaults]
+[serve.llama-server.models-defaults]
 ctx-size = 32768
 cache-type-k = "bf16"
 cache-type-v = "bf16"
 presence-penalty = 0.0
 repeat-penalty = 1.0
 
-[models.gemma-4-26b-a4b]
+[models.gemma-4-26b-a4b.fetch.hf]
 repository = "unsloth/gemma-4-26B-A4B-it-GGUF"
 download-dir = "${LLML_MODEL_BASE_DIR}/unsloth/gemma-4-26B-A4B-it-GGUF"
+include = [
+  "*mmproj*BF16.gguf",
+  "*UD*Q4_K_XL.gguf",
+]
+
+[models.gemma-4-26b-a4b.serve.llama-server]
 model = "${LLML_MODEL_BASE_DIR}/unsloth/gemma-4-26B-A4B-it-GGUF/gemma-4-26B-A4B-it-UD-Q4_K_XL.gguf"
 mmproj = "${LLML_MODEL_BASE_DIR}/unsloth/gemma-4-26B-A4B-it-GGUF/mmproj-BF16.gguf"
 temperature = 1.0
@@ -43,9 +37,15 @@ top-p = 0.95
 top-k = 64
 min-p = 0.0
 
-[models.gemma-4-31b]
+[models.gemma-4-31b.fetch.hf]
 repository = "unsloth/gemma-4-31B-it-GGUF"
 download-dir = "${LLML_MODEL_BASE_DIR}/unsloth/gemma-4-31B-it-GGUF"
+include = [
+  "*mmproj*BF16.gguf",
+  "*UD*Q4_K_XL.gguf",
+]
+
+[models.gemma-4-31b.serve.llama-server]
 model = "${LLML_MODEL_BASE_DIR}/unsloth/gemma-4-31B-it-GGUF/gemma-4-31B-it-UD-Q4_K_XL.gguf"
 mmproj = "${LLML_MODEL_BASE_DIR}/unsloth/gemma-4-31B-it-GGUF/mmproj-BF16.gguf"
 temperature = 1.0
@@ -53,9 +53,15 @@ top-p = 0.95
 top-k = 64
 min-p = 0.0
 
-[models."qwen-3.6-27b"]
+[models."qwen-3.6-27b".fetch.hf]
 repository = "unsloth/Qwen3.6-27B-GGUF"
 download-dir = "${LLML_MODEL_BASE_DIR}/unsloth/Qwen3.6-27B-GGUF"
+include = [
+  "*mmproj*BF16.gguf",
+  "*UD*Q4_K_XL.gguf",
+]
+
+[models."qwen-3.6-27b".serve.llama-server]
 model = "${LLML_MODEL_BASE_DIR}/unsloth/Qwen3.6-27B-GGUF/Qwen3.6-27B-UD-Q4_K_XL.gguf"
 mmproj = "${LLML_MODEL_BASE_DIR}/unsloth/Qwen3.6-27B-GGUF/mmproj-BF16.gguf"
 temperature = 0.6
@@ -63,9 +69,15 @@ top-p = 0.95
 top-k = 20
 min-p = 0.0
 
-[models."qwen-3.6-35b-a3b"]
+[models."qwen-3.6-35b-a3b".fetch.hf]
 repository = "unsloth/Qwen3.6-35B-A3B-GGUF"
 download-dir = "${LLML_MODEL_BASE_DIR}/unsloth/Qwen3.6-35B-A3B-GGUF"
+include = [
+  "*mmproj*BF16.gguf",
+  "*UD*Q4_K_XL.gguf",
+]
+
+[models."qwen-3.6-35b-a3b".serve.llama-server]
 model = "${LLML_MODEL_BASE_DIR}/unsloth/Qwen3.6-35B-A3B-GGUF/Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf"
 mmproj = "${LLML_MODEL_BASE_DIR}/unsloth/Qwen3.6-35B-A3B-GGUF/mmproj-BF16.gguf"
 temperature = 0.6
