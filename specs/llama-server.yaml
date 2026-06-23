@@ -1,0 +1,15 @@
+---
+llama-server:
+  glass:
+    arguments:
+      - --host 0.0.0.0
+      - --port 8080
+      - --cache-prompt
+      - --flash-attn on
+      - --gpu-layers auto
+      - --jinja
+      - --kv-offload
+      - --models-autoload
+      - --models-max 1
+      - --models-preset v:/model/llama/models.ini
+      - --sleep-idle-seconds 600

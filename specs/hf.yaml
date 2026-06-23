@@ -1,0 +1,15 @@
+---
+hf:
+  download:
+    gemma-4-26b-a4b:
+      arguments:
+        - unsloth/gemma-4-26B-A4B-it-GGUF
+        - --include "*mmproj*BF16.gguf"
+        - --include "*UD*Q4_K_XL.gguf"
+        - --local-dir v:/model/llama/unsloth/gemma-4-26B-A4B-it-GGUF
+    qwen-3.6-35b-a3b:
+      arguments:
+        - unsloth/Qwen3.6-35B-A3B-GGUF
+        - --include "*mmproj*BF16.gguf"
+        - --include "*UD*Q4_K_XL.gguf"
+        - --local-dir v:/model/llama/unsloth/Qwen3.6-35B-A3B-GGUF
