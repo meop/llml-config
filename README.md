@@ -1,19 +1,25 @@
 # llml-config
 
-Configuration specs for `llml`.
+Configuration instances for `llml`.
 
-Spec files live in `specs/*.toml`. The filename supplies the provider or inference-engine command name, and each file defines the command tree below that name.
+Instances live in `instances/*.toml`. Each instance is a cohesive machine/profile config containing provider choices, action settings, and model definitions.
 
-`llama-server/models.toml` is converted to `models.ini` by `llml` before launch. It may use `${LLML_MODEL_BASE_DIR}` so checked-in config can point at stable symlink paths while each machine chooses where those symlinks live. `llama-server` is given the generated `models.ini`; it is not expected to expand the placeholders itself.
+`llml serve <instance>` generates a `models.ini` for `llama-server` from models in that instance that actually exist on disk. `llama-server` is given the generated `models.ini`; it is not expected to expand placeholders itself.
 
 Example:
 
 ```toml
-[download.example-model]
-arguments = [
-  "org/model-repo",
-  "--local-dir ${LLML_MODEL_BASE_DIR}/org/model-repo",
-]
+[download]
+provider = "hf"
+
+[serve]
+provider = "llama-server"
+arguments = ["--models-preset ${LLML_LLAMA_SERVER_MODELS_INI}"]
+
+[models.example-model]
+repository = "org/model-repo"
+download-dir = "${LLML_MODEL_BASE_DIR}/org/model-repo"
+model = "${LLML_MODEL_BASE_DIR}/org/model-repo/model.gguf"
 ```
 
-`specs/hf.toml` provides the `hf` command because the file is named `hf.toml`.
+`instances/desktop.toml` provides the `desktop` instance.
