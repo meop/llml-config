@@ -12,13 +12,16 @@ Example:
 [serve.llama-server]
 arguments = ["--models-preset ${LLML_LLAMA_SERVER_MODELS_INI}"]
 
-[models.example-model.fetch.hf]
+[models.example-model]
 repository = "org/model-repo"
-download-dir = "${LLML_MODEL_BASE_DIR}/org/model-repo"
-include = ["*.gguf"]
+local-dir = "${LLML_MODEL_BASE_DIR}/org/model-repo"
+model = "model.gguf"
+mmproj = "mmproj.gguf"
+
+[models.example-model.fetch.hf]
 
 [models.example-model.serve.llama-server]
-model = "${LLML_MODEL_BASE_DIR}/org/model-repo/model.gguf"
+temperature = 1.0
 ```
 
 `instances/desktop.toml` provides the `desktop` instance.
