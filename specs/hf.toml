@@ -1,0 +1,15 @@
+[download."gemma-4-26b-a4b"]
+arguments = [
+  "unsloth/gemma-4-26B-A4B-it-GGUF",
+  "--include \"*mmproj*BF16.gguf\"",
+  "--include \"*UD*Q4_K_XL.gguf\"",
+  "--local-dir ${LLML_MODEL_BASE_DIR}/unsloth/gemma-4-26B-A4B-it-GGUF",
+]
+
+[download."qwen-3.6-35b-a3b"]
+arguments = [
+  "unsloth/Qwen3.6-35B-A3B-GGUF",
+  "--include \"*mmproj*BF16.gguf\"",
+  "--include \"*UD*Q4_K_XL.gguf\"",
+  "--local-dir ${LLML_MODEL_BASE_DIR}/unsloth/Qwen3.6-35B-A3B-GGUF",
+]
