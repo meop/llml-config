@@ -13,15 +13,22 @@ Example:
 arguments = ["--models-preset ${LLML_LLAMA_SERVER_MODELS_INI}"]
 
 [models.example-model]
-repository = "org/model-repo"
+repo = "org/model-repo"
 local-dir = "${LLML_MODEL_BASE_DIR}/org/model-repo"
-model = "${local-dir}/model.gguf"
-mmproj = "${local-dir}/mmproj.gguf"
+model-file = "model.gguf"
+mmproj-file = "mmproj.gguf"
 
 [models.example-model.fetch.hf]
-files = ["model.gguf", "mmproj.gguf"]
+arguments = [
+  "${repo}",
+  "${model-file}",
+  "${mmproj-file}",
+  "--local-dir ${local-dir}",
+]
 
 [models.example-model.serve.llama-server]
+model = "${local-dir}/${model-file}"
+mmproj = "${local-dir}/${mmproj-file}"
 temperature = 1.0
 ```
 
