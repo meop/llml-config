@@ -15,10 +15,11 @@ arguments = ["--models-preset ${LLML_LLAMA_SERVER_MODELS_INI}"]
 [models.example-model]
 repository = "org/model-repo"
 local-dir = "${LLML_MODEL_BASE_DIR}/org/model-repo"
-model = "model.gguf"
-mmproj = "mmproj.gguf"
+model = "${local-dir}/model.gguf"
+mmproj = "${local-dir}/mmproj.gguf"
 
 [models.example-model.fetch.hf]
+files = ["model.gguf", "mmproj.gguf"]
 
 [models.example-model.serve.llama-server]
 temperature = 1.0
