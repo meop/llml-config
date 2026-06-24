@@ -26,7 +26,7 @@ local-dir = "${LLML_MODEL_DIR}/unsloth/gemma-4-26B-A4B-it-GGUF"
 model-file = "gemma-4-26B-A4B-it-UD-Q4_K_XL.gguf"
 mmproj-file = "mmproj-BF16.gguf"
 
-[models.gemma-4-26b-a4b.fetch.hf]
+[models.gemma-4-26b-a4b.pull.hf]
 arguments = [
   "${repo}",
   "${model-file}",
@@ -48,7 +48,7 @@ local-dir = "${LLML_MODEL_DIR}/unsloth/gemma-4-31B-it-GGUF"
 model-file = "gemma-4-31B-it-UD-Q4_K_XL.gguf"
 mmproj-file = "mmproj-BF16.gguf"
 
-[models.gemma-4-31b.fetch.hf]
+[models.gemma-4-31b.pull.hf]
 arguments = [
   "${repo}",
   "${model-file}",
@@ -70,7 +70,7 @@ local-dir = "${LLML_MODEL_DIR}/unsloth/Qwen3.6-27B-GGUF"
 model-file = "Qwen3.6-27B-UD-Q4_K_XL.gguf"
 mmproj-file = "mmproj-BF16.gguf"
 
-[models."qwen-3.6-27b".fetch.hf]
+[models."qwen-3.6-27b".pull.hf]
 arguments = [
   "${repo}",
   "${model-file}",
@@ -92,7 +92,7 @@ local-dir = "${LLML_MODEL_DIR}/unsloth/Qwen3.6-35B-A3B-GGUF"
 model-file = "Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf"
 mmproj-file = "mmproj-BF16.gguf"
 
-[models."qwen-3.6-35b-a3b".fetch.hf]
+[models."qwen-3.6-35b-a3b".pull.hf]
 arguments = [
   "${repo}",
   "${model-file}",
