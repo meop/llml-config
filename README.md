@@ -1,4 +1,4 @@
-# llml-config
+# config
 
 Configuration instances for `llml`.
 
