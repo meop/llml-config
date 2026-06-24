@@ -14,7 +14,7 @@ arguments = ["--models-preset ${LLML_LLAMA_SERVER_MODELS_INI}"]
 
 [models.example-model]
 repo = "org/model-repo"
-local-dir = "${LLML_MODEL_BASE_DIR}/org/model-repo"
+local-dir = "${LLML_MODEL_DIR}/org/model-repo"
 model-file = "model.gguf"
 mmproj-file = "mmproj.gguf"
 

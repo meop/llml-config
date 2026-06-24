@@ -22,7 +22,7 @@ repeat-penalty = 1.0
 
 [models.gemma-4-26b-a4b]
 repo = "unsloth/gemma-4-26B-A4B-it-GGUF"
-local-dir = "${LLML_MODEL_BASE_DIR}/unsloth/gemma-4-26B-A4B-it-GGUF"
+local-dir = "${LLML_MODEL_DIR}/unsloth/gemma-4-26B-A4B-it-GGUF"
 model-file = "gemma-4-26B-A4B-it-UD-Q4_K_XL.gguf"
 mmproj-file = "mmproj-BF16.gguf"
 
@@ -44,7 +44,7 @@ min-p = 0.0
 
 [models.gemma-4-31b]
 repo = "unsloth/gemma-4-31B-it-GGUF"
-local-dir = "${LLML_MODEL_BASE_DIR}/unsloth/gemma-4-31B-it-GGUF"
+local-dir = "${LLML_MODEL_DIR}/unsloth/gemma-4-31B-it-GGUF"
 model-file = "gemma-4-31B-it-UD-Q4_K_XL.gguf"
 mmproj-file = "mmproj-BF16.gguf"
 
@@ -66,7 +66,7 @@ min-p = 0.0
 
 [models."qwen-3.6-27b"]
 repo = "unsloth/Qwen3.6-27B-GGUF"
-local-dir = "${LLML_MODEL_BASE_DIR}/unsloth/Qwen3.6-27B-GGUF"
+local-dir = "${LLML_MODEL_DIR}/unsloth/Qwen3.6-27B-GGUF"
 model-file = "Qwen3.6-27B-UD-Q4_K_XL.gguf"
 mmproj-file = "mmproj-BF16.gguf"
 
@@ -88,7 +88,7 @@ min-p = 0.0
 
 [models."qwen-3.6-35b-a3b"]
 repo = "unsloth/Qwen3.6-35B-A3B-GGUF"
-local-dir = "${LLML_MODEL_BASE_DIR}/unsloth/Qwen3.6-35B-A3B-GGUF"
+local-dir = "${LLML_MODEL_DIR}/unsloth/Qwen3.6-35B-A3B-GGUF"
 model-file = "Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf"
 mmproj-file = "mmproj-BF16.gguf"
 
