@@ -18,7 +18,7 @@ local-dir = "${LLML_MODEL_DIR}/org/model-repo"
 model-file = "model.gguf"
 mmproj-file = "mmproj.gguf"
 
-[models.example-model.pull.hf]
+[models.example-model.sync.hf]
 arguments = [
   "${repo}",
   "${model-file}",
