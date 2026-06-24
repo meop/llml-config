@@ -13,7 +13,7 @@ arguments = [
   "--sleep-idle-seconds 600",
 ]
 
-[serve.llama-server.models-defaults]
+[serve.llama-server.defaults]
 ctx-size = 32768
 cache-type-k = "bf16"
 cache-type-v = "bf16"
